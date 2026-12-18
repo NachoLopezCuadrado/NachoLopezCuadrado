@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://simonslead.com"><img src="https://img.shields.io/badge/simonslead.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="simonslead.com" /></a>
   <a href="https://github.com/NachoLopezCuadrado?tab=repositories"><img src="https://img.shields.io/badge/Open%20source-MIT-10b981?style=for-the-badge&logo=github&logoColor=white" alt="Open source" /></a>
+  <a href="https://github.com/NachoLopezCuadrado"><img src="https://img.shields.io/github/followers/NachoLopezCuadrado?label=Follow&style=for-the-badge&logo=github&color=24292f" alt="Follow @NachoLopezCuadrado on GitHub" /></a>
 </p>
 
 ---
@@ -19,6 +20,7 @@
 |---|---|---|
 | 🛡️ **[N Shield](https://github.com/NachoLopezCuadrado/Nshield)** | All-in-one macOS security suite: firewall hardening, honeypots & active defense, data-egress monitor, one-click cleanup. | Electron · React · Node |
 | 🧠 **[Open Brain](https://github.com/NachoLopezCuadrado/open-brain)** | Local-first second brain: conversational RAG over 400+ knowledge items, local embeddings, secrets redacted before anything leaves the machine. | Electron · React · RAG · OpenRouter |
+| 🔎 **[GEO Audit MCP](https://github.com/NachoLopezCuadrado/geo-audit-mcp)** | Free MCP server: is your website ready for AI search? 14 checks (AI crawlers, llms.txt, schema, server-rendered text) and a 0-100 score from Claude, Cursor or any MCP client. | Node · MCP · Docker |
 | 🤖 **[N-antibot](https://github.com/NachoLopezCuadrado/N-antibot)** | Cuts bots off at the web server, counts the ad clicks they faked and prepares the refund claim. Zero dependencies. | Python · nginx · Caddy · Apache |
 
 ### 🧰 Tech I use
@@ -46,4 +48,6 @@
 
 ### 📫 Get in touch
 
-Open an issue in any repo, or find me at **[simonslead.com](https://simonslead.com)**.
+Open an issue in any repo, or find me at **[simonslead.com](https://simonslead.com)**. Hablo español e inglés.
+
+⭐ If any of these tools saves you time, a star on the repo or a **[follow](https://github.com/NachoLopezCuadrado)** helps me keep shipping them in the open. New releases show up in your GitHub feed.
