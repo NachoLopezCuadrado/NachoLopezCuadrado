@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>I build AI tools and security software.</strong><br/>
-  MCP servers · local-first RAG · macOS security · AI search (GEO)<br/>
+  AI agents · local-first RAG · macOS security · AI search (GEO)<br/>
   CEO of <a href="https://simonslead.com">simonslead.com</a> · Madrid 🇪🇸
 </p>
 
@@ -18,7 +18,6 @@
 | Project | What it does | Stack |
 |---|---|---|
 | 🛡️ **[N Shield](https://github.com/NachoLopezCuadrado/Nshield)** | All-in-one macOS security suite: firewall hardening, honeypots & active defense, data-egress monitor, one-click cleanup. | Electron · React · Node |
-| 🔎 **[GEO Audit MCP](https://github.com/NachoLopezCuadrado/geo-audit-mcp)** | MCP server that checks if a website can be read, cited and recommended by ChatGPT, Gemini, Perplexity and Claude. 14 checks, 0–100 score, a fix for each. | MCP · Node.js |
 | 🧠 **[Open Brain](https://github.com/NachoLopezCuadrado/open-brain)** | Local-first second brain: conversational RAG over 400+ knowledge items, local embeddings, secrets redacted before anything leaves the machine. | Electron · React · RAG · OpenRouter |
 | 🤖 **[N-antibot](https://github.com/NachoLopezCuadrado/N-antibot)** | Cuts bots off at the web server, counts the ad clicks they faked and prepares the refund claim. Zero dependencies. | Python · nginx · Caddy · Apache |
 
